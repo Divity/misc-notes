@@ -3,18 +3,50 @@
 <title>Halden Privacy</title>
 <style>body{font:16px/1.6 system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 16px;color:#222;background:#fff}a{color:#2456c4}</style>
 </head><body>
-<h1>Privacy Policy</h1>
+<h1>Halden Privacy Policy</h1>
 <p>Last updated: December 2, 2026</p>
-<p>Halden runs only on its owner's computer and is used only with the owner's own accounts.</p>
-<h2>What it stores</h2>
-<p>The access tokens issued by TikTok, YouTube and Instagram when the owner signs in, and a local list of
-scheduled posts. These are stored only on the owner's computer and are never sent anywhere except back to
-the platform that issued them.</p>
-<h2>What it does not do</h2>
-<p>Halden does not collect, sell or share personal data, does not track anyone, and does not access other
-users' accounts or data. It has no server and no analytics.</p>
-<h2>Removing access</h2>
-<p>The owner can revoke Halden's access at any time from each platform's connected-apps settings, and delete
-the stored tokens from their computer.</p>
+<p>Halden is a desktop application that uploads short videos created by its owner to the owner's own
+YouTube, TikTok and Instagram accounts on a schedule. This policy explains what data Halden accesses,
+how it is used, stored and protected, and how to remove it.</p>
+
+<h2>Data Halden accesses</h2>
+<p>When you sign in with Google, Halden requests these YouTube Data API permissions:</p>
+<ul>
+  <li><strong>youtube.upload</strong> (manage your YouTube videos): used only to upload videos you have
+      queued in Halden to your own channel, with the title, description and privacy setting you chose.</li>
+  <li><strong>youtube.readonly</strong> (view your YouTube account): used only to read the view, like and
+      comment counts of videos that Halden uploaded, so you can see which posts performed best.</li>
+</ul>
+<p>Halden also receives OAuth access and refresh tokens from Google, TikTok and Instagram when you sign in.
+Halden does not access your contacts, email, files, browsing data, or any data about other users.</p>
+
+<h2>How data is used</h2>
+<p>Google user data is used only to provide the features above: uploading your videos and showing you
+their statistics. It is not used for advertising, not used to train any AI or machine-learning models,
+not sold, and not transferred to any third party.</p>
+
+<h2>Storage and security</h2>
+<p>All data stays on your own computer: tokens in a local credentials folder and the posting schedule and
+video statistics in a local database file. Halden has no server and sends data only directly to the
+platform it belongs to (for example, YouTube data only to Google's YouTube API) over encrypted HTTPS.</p>
+
+<h2>Sharing</h2>
+<p>Halden does not share, sell or disclose any user data to anyone.</p>
+
+<h2>Retention and deletion</h2>
+<p>Data is kept only while you use Halden. You can delete it at any time by deleting the local credentials
+folder and database file. You can revoke Halden's access to your Google account at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and similarly from
+TikTok's and Instagram's connected-apps settings.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Halden's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be raised as an issue at
+<a href="https://github.com/Divity/misc-notes/issues">github.com/Divity/misc-notes/issues</a>.</p>
+
 <p><a href="index.html">Home</a> · <a href="terms.html">Terms of Service</a></p>
 </body></html>
